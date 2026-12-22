@@ -1,0 +1,47 @@
+{
+    "story_id": "memory_test_001",
+    "characters": [
+        {
+            "name": "Alex",
+            "age": 26,
+            "location": "London"
+        },
+        {
+            "name": "Mike",
+            "age": 28,
+            "location": "London"
+        },
+        {
+            "name": "Alex",
+            "age": 25,
+            "location": "Delhi"
+        }
+    ],
+    "relationships": [
+        {
+            "character_1": "Alex",
+            "character_2": "Mike",
+            "relationship": "Friends"
+        }
+    ],
+    "events": [
+        {
+            "description": "Alex met Mike."
+        }
+    ],
+    "world_facts": [
+        {
+            "fact": "The story takes place in London."
+        }
+    ],
+    "scenes": [
+        "Alex met Mike in London.",
+        "Alex met Mike in London."
+    ],
+    "scene_metadata": [
+        {
+            "scene_id": "scene_0001",
+            "scene_number": 1
+        }
+    ]
+}
